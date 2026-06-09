@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Čerstvé potraviny až ke dveřím.">
+  <title>Dobroty domů | Online potraviny</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">
+    <span>Doprava zdarma při nákupu nad 1 200 Kč</span>
+    <span class="announcement-extra">Objednejte do 18:00 a zítra vaříte</span>
+  </div>
+
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="Dobroty domů">
+      <span class="logo-mark">D</span>
+      <span>dobroty<small>domů</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Hlavní navigace">
+      <a class="active" href="#produkty">Obchod</a>
+      <a href="#jak-to-funguje">Jak to funguje</a>
+      <a href="#onas">O nás</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button search-toggle" aria-label="Otevřít vyhledávání">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+      </button>
+      <button class="cart-button" aria-label="Otevřít košík">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20 8H7"></path><circle cx="10" cy="20" r="1"></circle><circle cx="17" cy="20" r="1"></circle></svg>
+        <span>Košík</span>
+        <b class="cart-count">0</b>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">Poctivě vybráno</span>
+        <h1>Čerstvé dobroty.<br><em>Rovnou domů.</em></h1>
+        <p>Každý den vybíráme to nejlepší od lokálních farmářů a ověřených výrobců. Bez front, bez kompromisů.</p>
+        <a class="primary-button" href="#produkty">
+          Nakoupit potraviny
+          <span>→</span>
+        </a>
+        <div class="trust-row">
+          <span>✓ Čerstvost zaručena</span>
+          <span>✓ Doručení zítra</span>
+        </div>
+      </div>
+      <div class="hero-image" role="img" aria-label="Taška plná čerstvých potravin"></div>
+      <div class="hero-note">
+        <strong>100%</strong>
+        <span>čerstvosti<br>v každé tašce</span>
+      </div>
+    </section>
+
+    <section class="benefits" id="jak-to-funguje">
+      <article>
+        <span class="benefit-icon">⌁</span>
+        <div><strong>Lokální původ</strong><p>Známe naše dodavatele jménem.</p></div>
+      </article>
+      <article>
+        <span class="benefit-icon">□</span>
+        <div><strong>Doručení až ke dveřím</strong><p>V čase, který sedí vašemu dni.</p></div>
+      </article>
+      <article>
+        <span class="benefit-icon">♧</span>
+        <div><strong>Méně obalů</strong><p>Balíme ohleduplně a s rozumem.</p></div>
+      </article>
+    </section>
+
+    <section class="shop-section" id="produkty">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Na co máte chuť?</span>
+          <h2>To nejlepší z naší spíže</h2>
+        </div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+          <input id="searchInput" type="search" placeholder="Hledat dobroty...">
+        </div>
+      </div>
+
+      <div class="category-tabs" role="tablist" aria-label="Kategorie produktů">
+        <button class="category-tab active" data-category="all">Všechny dobroty</button>
+        <button class="category-tab" data-category="Ovoce a zelenina">Ovoce & zelenina</button>
+        <button class="category-tab" data-category="Pečivo">Pečivo</button>
+        <button class="category-tab" data-category="Mléčné">Mléčné</button>
+        <button class="category-tab" data-category="Spíž">Do spíže</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyState">Tuhle dobrotu jsme nenašli. Zkuste jiné hledání.</p>
+    </section>
+
+    <section class="story" id="onas">
+      <div class="story-number">24</div>
+      <div>
+        <span class="eyebrow">Proč právě my</span>
+        <h2>Od lidí, kteří vědí,<br>jak chutná <em>poctivost.</em></h2>
+      </div>
+      <p>Spolupracujeme s 24 rodinnými farmami a malými výrobci z Česka. Díky tomu víme, odkud každá potravina pochází a kdo za ní stojí.</p>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" aria-hidden="true">
+    <div class="cart-header">
+      <div><span class="eyebrow">Vaše dobroty</span><h2>Nákupní košík</h2></div>
+      <button class="close-cart icon-button" aria-label="Zavřít košík">×</button>
+    </div>
+    <div class="cart-items"></div>
+    <div class="cart-empty">
+      <span>🧺</span>
+      <h3>Košík zatím zeje prázdnotou</h3>
+      <p>Přidejte si něco dobrého.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Celkem</span><strong>0 Kč</strong></div>
+      <button class="primary-button checkout-button">Pokračovat k objednávce <span>→</span></button>
+    </div>
+  </aside>
+  <div class="overlay"></div>
+  <div class="toast" role="status">Přidáno do košíku</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
